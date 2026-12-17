@@ -1,0 +1,23 @@
+{
+  "name": "box-invoice-review-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.9.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "seed": "node --env-file-if-exists=.env scripts/seed.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "box-node-sdk": "10.22.0",
+    "express": "5.3.0",
+    "multer": "2.5.0",
+    "pdfkit": "0.21.0"
+  },
+  "overrides": {
+    "get-uri": {
+      "basic-ftp": "6.2.6"
+    }
+  }
+}
